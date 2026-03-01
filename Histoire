@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Histoire du Monde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Histoire du Monde</h1>
+
+<div id="controls">
+    <label for="year">Choisir une date :</label>
+    <input type="range" id="year" min="-3000" max="2025" value="0" step="25">
+    <span id="yearDisplay">0</span>
+</div>
+
+<div id="map-container">
+    <!-- Carte du monde simplifiée en SVG -->
+    <svg id="world-map" viewBox="0 0 2000 1001">
+        <g id="afrique" class="continent">
+            <path d="M 950 500 L 1000 600 L 900 700 Z" />
+        </g>
+        <g id="europe" class="continent">
+            <path d="M 900 300 L 950 350 L 850 400 Z" />
+        </g>
+        <g id="asie" class="continent">
+            <path d="M 1100 300 L 1300 400 L 1200 500 Z" />
+        </g>
+        <g id="amerique-nord" class="continent">
+            <path d="M 300 200 L 500 300 L 400 400 Z" />
+        </g>
+        <g id="amerique-sud" class="continent">
+            <path d="M 400 500 L 450 650 L 350 700 Z" />
+        </g>
+        <g id="oceanie" class="continent">
+            <path d="M 1500 700 L 1600 750 L 1550 800 Z" />
+        </g>
+    </svg>
+</div>
+
+<div id="info-panel">
+    <h2 id="title">Clique sur un continent</h2>
+    <p id="content">Les informations historiques apparaîtront ici.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
